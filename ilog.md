@@ -1,6 +1,6 @@
-Welcome to the BDHackathon2019AT wiki!
-
 # iLog 
+
+https://ec.europa.eu/eurostat/cros/content/i-log-data-collection_en
 
 Asks every hour for the activities of the last hour.
 
@@ -32,6 +32,9 @@ Asks every hour for the activities of the last hour.
 * Headset
 * Touch events
 
+## Data products:
+
+ilog_overview.csv: Overview with how many lines of sensor data were collected by respondent
 
 ## Question Improvements
 
@@ -47,3 +50,4 @@ Asks every hour for the activities of the last hour.
      * position
      * touch
      * linear acceleartion
+
